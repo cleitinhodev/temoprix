@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# PyInstaller / builds (o .exe vai para as Releases do GitHub, não para o repositório)
+build/
+dist/
+*.exe
+*.zip
+*.patch
+
+# IDEs / sistema
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# saídas locais
+screens/
